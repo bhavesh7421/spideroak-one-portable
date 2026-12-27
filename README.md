@@ -62,3 +62,4 @@ Set the vault auto-lock timer before you load any files. The user's default was 
 Spideroak One is a product of SpiderOak, Inc. Spideroak One Portable refers to the portable Windows build of that software; names and functionality remain the vendor's. This interview reflects one user's experience and is not official documentation.
 
 <!-- m:d65282aee3 -->
+
